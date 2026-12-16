@@ -1,17 +1,14 @@
 let n1=10
-let n2=11
 
-let res = n1 ^ n2 // Compara os bits correspondentes de n1 e n2.
-                  // Precisam ser diferentes para retornar 1.
+let res = n1 >> 1 // Desloca (um) bit(s) para a direita e preenche os espaços vazios com zeros.
 
 console.log(res);
 /* 
-Decimal → Binario:
-
 10 → 00001010
-11 → 00001011 
+     00000101 → 5
 
-Logo:00000001 → 1
+Deslocar uma posição para a direita equivale a dividir por 2, descartando a parte decimal.
 */
+
 
 
