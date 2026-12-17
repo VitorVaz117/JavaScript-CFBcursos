@@ -1,10 +1,11 @@
-const soma=(v1,v2,v3)=>{
-    return v1+v2+v3
-}
+const objs1 = document.getElementsByTagName("div")
+//getElementsByTagName: retorna uma coleção de elementos html
+//Uma coleção de elementos é diferente de um array
+//Então, dentro de objs eu tenho uma coleção de elementos div
+const objs2 = [...document.getElementsByTagName("div")]//spread
 
-let valores = [1,5,4] //array
-
-console.log(soma(...valores))//sem o spread nao funciona ao passar os parametros da funcao
+console.log(objs1)
+console.log(objs2)
 
 
 
