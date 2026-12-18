@@ -1,13 +1,9 @@
 // São funções que não possuem um nome associado à sua declaração.
 // Podem ser atribuídas a variáveis ou utilizadas diretamente em expressões.
 
-const f=function (...valores){
-    let res = 0
-    for(v of valores){// v recebe os valores do array "valores"
-        res+=v
-    }
-    return res//retorna a soma
-}
+//TADA VEZ QUE FALARMOS DE CONSTRUTOR OU CLASSE É NECESSÁRIO O OPERADOR NEW
 
-console.log(f(10,5));
+const f=new Function("v1","v2","return v1+v2")//Função Construtor (e tmb Função Anônima)
+
+console.log(f(20,5));
 
