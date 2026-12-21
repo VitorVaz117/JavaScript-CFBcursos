@@ -20,10 +20,16 @@ cursos.map((el, indice)=>{
     // Evento de clique no ícone
     icone.addEventListener("click", (evt) => {
         caixa1.removeChild(novoElemento)
+        console.log("icone removido: " + el) //el contém o nome do curso atual.
     })
 
     caixa1.appendChild(novoElemento)
 })
+
+
+
+
+
 
 
 
