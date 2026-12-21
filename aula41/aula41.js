@@ -10,6 +10,18 @@ cursos.map((el, indice)=>{
     novoElemento.setAttribute("id","c" + indice) //id = c1, c2, c3 ...
     novoElemento.setAttribute("class","curso c1")
     novoElemento.innerHTML=el
+    
+    // Criando o ícone
+    const icone = document.createElement("i")//Cria uma nova tag <i>.
+    icone.setAttribute("class", "fa-regular fa-trash-can") //<i class="fa-regular fa-trash-can"></i>
+
+    novoElemento.appendChild(icone)// Adicionando o ícone à div
+
+    // Evento de clique no ícone
+    icone.addEventListener("click", (evt) => {
+        caixa1.removeChild(novoElemento)
+    })
+
     caixa1.appendChild(novoElemento)
 })
 
