@@ -1,63 +1,57 @@
 //Classe carro
-class Carro {
+class Pessoa {
     // Método construtor chamado automaticamente quando instanciamos um objeto dessa classe.
-    constructor(pnome, ptipo) {
+    constructor(pnome, pidade) {
         this.nome = pnome//atribui o valor recebido pelo parâmetro pnome à propriedade do objeto.
-
-        if (ptipo == 1) {
-            this.tipo = "Esportivo"
-            this.velmax = 300
-        } else if (ptipo == 2) {
-            this.tipo = "Utilitário"
-            this.velmax = 100
-        } else if (ptipo == 3) {
-            this.tipo = "Passeio"
-            this.velmax = 160
-        } else {
-            this.tipo = "Militar"
-            this.velmax = 180
-        }
+        this.idade = pidade
     }
 
-    getNome(){
+    getNome() {
         return this.nome
     }
 
-    getTipo(){
-        return this.tipo
+    getIdade() {
+        return this.idade
     }
 
-    getVelMax(){
-        return this.velmax
+    setNome(nome) {
+        return this.nome = nome
     }
 
-    setNome(nome){
-        return this.nome=nome
+    setIdade(idade) {
+        return this.idade = idade
     }
 
-    info(){//info() é um método da classe Carro que faz a impressao das propriedades do carro
+    info() {
         console.log("Nome.: " + this.nome)
-        console.log("Tipo.: " + this.tipo)
-        console.log("V.Max.: " + this.velmax)
+        console.log("Idade.: " + this.idade)
         console.log("--------------------")
     }
-
 }
 
-let c1 = new Carro("Rapidao",1)
-let c2 = new Carro("Super Luxo",2)
-let c3 = new Carro("Bombadao",4)
-let c4 = new Carro("Carrega tudo",3)
+let pessoas = []
+const btn_add = document.querySelector("#btn_add")
+const res = document.querySelector(".res")
 
+const addPessoa = () => {
+    res.innerHTML = ""
+    pessoas.map((p) => {
+        const div = document.createElement("div")
+        div.setAttribute("class", "pessoa")
+        div.innerHTML = `Nome:${p.getNome()}<br/>Idade:${p.getIdade()}`
+        res.appendChild(div)
+    })
+}
 
-c1.info()
-//c2.info()
-//c3.info()
-//c4.info()
-
-c1.setNome("SUPER VELOZ")
-console.log(c1.getNome())
-console.log(c1.getTipo())
-
+//Todas vez que clicar em "adicionar" criar uma nova pessoa e adicionar no array
+btn_add.addEventListener("click", (evt) => {
+    const nome = document.querySelector("#f_nome")
+    const idade = document.querySelector("#f_idade")
+    const p = new Pessoa(nome.value, idade.value)
+    pessoas.push(p)
+    nome.value = ""
+    idade.value = ""
+    addPessoa()
+})
 
 
