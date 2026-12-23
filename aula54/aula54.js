@@ -13,7 +13,12 @@ mapa.set("canal",100)
 
 //console.log(mapa)
 
-caixa.innerHTML=mapa.get("curso")
+//caixa.innerHTML=mapa.get("curso")//O método get() procura uma chave específica e retorna o valor correspondente.
 
-
+//O método has() verifica se uma chave existe.
+if(mapa.has("canal")){
+    caixa.innerHTML="A chave existe na coleção"
+}else{
+    caixa.innerHTML="A chave NÂO esta na coleção"
+}
 
