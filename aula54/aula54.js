@@ -1,15 +1,19 @@
 const caixa=document.querySelector("#caixa")
 
-let mapa = new Map()//Variavel mapa que armazena uma estrutura de dados do tipo Map
+let mapa = new Map()// Variável mapa que armazena uma estrutura de dados do tipo Map, permitindo armazenar informações em pares de chave e valor (key/value).
 
-//Cada elemento do map possue um conjunto de chave e valor
+//Uma característica importante do Map é que as chaves precisam ser únicas, mas os valores podem se repetir.
+
+//Inclusive, as chaves podem ser de diferentes tipos: strings, números, objetos etc.
 
 mapa.set("curso","Javascript") 
 mapa.set(10,"CFB cursos")
 mapa.set(1,100)
-mapa.set("canal",100)//É possivel ter valores iguais, mas nao chaves iguais
+mapa.set("canal",100)
 
 //console.log(mapa)
 
 caixa.innerHTML=mapa.get("curso")
+
+
 
