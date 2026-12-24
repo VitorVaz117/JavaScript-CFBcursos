@@ -1,4 +1,3 @@
-//Classe carro
 class Pessoa {
     // Método construtor chamado automaticamente quando instanciamos um objeto dessa classe.
     constructor(pnome, pidade) {
