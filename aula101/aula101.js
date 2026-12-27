@@ -1,6 +1,8 @@
 let nome = new String("Bruno")
 
 console.log(nome);
-console.log(typeof (nome))
 
-console.log(nome.charAt(3))
+console.log(nome.charAt(3))//charAt: retorna a posicao do caractere 
+
+
+
