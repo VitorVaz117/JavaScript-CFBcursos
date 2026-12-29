@@ -16,7 +16,7 @@ let a_usuarios = []
 //buscarUsuarios é uma função assincrona
 const buscarUsuarios = async () => {
 
-     //Ao iniciar o carregamento
+    //Ao iniciar o carregamento
     btn_buscar.innerHTML="Carregando..."
     btn_buscar.disabled = true
 
