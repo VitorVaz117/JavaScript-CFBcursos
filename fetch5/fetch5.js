@@ -107,3 +107,5 @@ const atualizarUsuario = async () => {
 
 
 btn_atualizar.addEventListener("click", atualizarUsuario)
+
+
